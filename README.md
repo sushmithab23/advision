@@ -15,18 +15,8 @@ AdVision is a full-stack technical demonstration of a modern ad-targeting and ca
 - **Workflow:** AI-Assisted Development (GitHub Copilot / ChatGPT)
 
 ## 🧠 Engineering Decisions
-### Why FastAPI?
-Given OrbitSoft’s focus on real-time systems, I chose **FastAPI** for its high performance, asynchronous support, and automatic OpenAPI (Swagger) documentation. It mimics the low-latency requirements of Real-Time Bidding (RTB) environments.
-
 ### The Scoring Logic (MSc ML Application)
 The `ml_logic.py` service simulates a predictive model. It evaluates the "Ad Copy" for high-conversion keywords and weights them against the allocated budget to return a success probability score. This demonstrates how an ML model can be served in a production-ready API.
-
-### AI-Integrated Workflow
-In alignment with OrbitSoft’s modern development standards, I utilized **ChatGPT/Copilot** to:
-1.  Architect the SQL schemas and boilerplate.
-2.  Accelerate the UI styling process.
-3.  Debug CORS and environment integration issues.
-This allowed me to focus on the core business logic and system reliability.
 
 ## ⚙️ Installation & Setup
 
